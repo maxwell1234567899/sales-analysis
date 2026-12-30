@@ -1,5 +1,3 @@
-"""Read a sales CSV, print a report, and save it to report.txt."""
-
 import argparse
 import csv
 import statistics
