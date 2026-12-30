@@ -1,5 +1,3 @@
-"""Number guessing game with repeated rounds and a win count."""
-
 import random
 
 
