@@ -1,22 +1,19 @@
-# Number Guessing Game
+# Python scripts
 
-A small beginner-friendly Python project (50 lines). The computer picks a
-secret number from 1 to 20, and you have 6 tries to guess it with "too high" /
-"too low" hints.
+A couple of small scripts for my teacher to look at.
 
-## How to run
+## What's here
 
-Make sure you have Python installed, then run:
+- `guessing_game.py` — pick a number between 1 and 20, six tries per round, with a running win count.
+- `sales_analysis.py` — reads a CSV with `date,category,amount`, prints summary stats, totals by category, and month-to-month change, then writes `report.txt`.
+- `sales.csv` — sample data, created automatically if the file is missing.
+- `report.txt` — output from the last run of `sales_analysis.py`.
+
+## Running
 
 ```bash
 python guessing_game.py
+python sales_analysis.py
+python sales_analysis.py --category Software
+python sales_analysis.py --file other_sales.csv
 ```
-
-## What you'll practice
-
-- `import random` for generating a secret number
-- `while` loops and `if / elif / else` decisions
-- Functions with `return` values
-- `input()` and converting text to an integer with `int()`
-- f-strings like `f"You got it in {attempts} tries!"`
-- `if __name__ == "__main__":` to run the game only when this file is executed directly
