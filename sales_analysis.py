@@ -1,12 +1,4 @@
-"""Sales data analyzer: a step up from a budget tracker into data analysis.
-
-Reads a CSV with columns: date,category,amount
-Prints summary statistics, a category breakdown, and a monthly trend,
-then saves the whole report to report.txt.
-
-New skills: csv.DictReader, statistics, defaultdict, lambdas, argparse,
-file writing, and cleaning bad data before analyzing it.
-"""
+"""Read a sales CSV, print a report, and save it to report.txt."""
 
 import argparse
 import csv
