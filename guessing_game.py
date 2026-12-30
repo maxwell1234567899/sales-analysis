@@ -1,4 +1,4 @@
-"""A tiny number guessing game — great for your first Python repository!"""
+"""Number guessing game with repeated rounds and a win count."""
 
 import random
 
